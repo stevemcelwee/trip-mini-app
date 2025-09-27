@@ -1,0 +1,20 @@
+/* Minimal CSS; the app uses utility-like classes defined inline for simplicity */
+:root { color-scheme: light; font: 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+body { margin: 0; background: #f8fafc; color: #0f172a; }
+.container { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.card { background: #fff; border-radius: 16px; border: 2px solid #e2e8f0; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 768px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1280px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+.badge { font-size: 12px; padding: 4px 8px; border-radius: 12px; background: #f1f5f9; display: inline-block; }
+.row { display: grid; gap: 8px; grid-template-columns: 1fr 1fr; }
+input, select { border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px 12px; }
+header { position: sticky; top: 0; background: rgba(255,255,255,.9); backdrop-filter: blur(6px); border-bottom: 1px solid #e2e8f0; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+h2 { font-size: 18px; margin: 12px 0; color: #334155; }
+.muted { color: #64748b; font-size: 13px; }
+.right { text-align: right; color: #64748b; font-size: 12px; }
+details summary { cursor: pointer; }
+.b-sky { border-color: #38bdf8; }
+.b-emerald { border-color: #34d399; }
+.b-amber { border-color: #f59e0b; }
